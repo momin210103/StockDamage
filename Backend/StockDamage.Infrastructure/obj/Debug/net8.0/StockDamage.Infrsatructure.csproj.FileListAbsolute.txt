@@ -1,0 +1,17 @@
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/bin/Debug/net8.0/StockDamage.Infrsatructure.deps.json
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/bin/Debug/net8.0/StockDamage.Infrsatructure.dll
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/bin/Debug/net8.0/StockDamage.Infrsatructure.pdb
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/bin/Debug/net8.0/StockDamage.Application.dll
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/bin/Debug/net8.0/StockDamage.Domain.dll
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/bin/Debug/net8.0/StockDamage.Application.pdb
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/bin/Debug/net8.0/StockDamage.Domain.pdb
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDamage.Infrsatructure.csproj.AssemblyReference.cache
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDamage.Infrsatructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDamage.Infrsatructure.AssemblyInfoInputs.cache
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDamage.Infrsatructure.AssemblyInfo.cs
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDamage.Infrsatructure.csproj.CoreCompileInputs.cache
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDam.00026EB0.Up2Date
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDamage.Infrsatructure.dll
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/refint/StockDamage.Infrsatructure.dll
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/StockDamage.Infrsatructure.pdb
+/home/momin-sheikh/StockDamage/StockDamage.Infrastructure/obj/Debug/net8.0/ref/StockDamage.Infrsatructure.dll

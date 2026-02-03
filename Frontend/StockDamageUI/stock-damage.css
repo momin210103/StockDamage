@@ -1,0 +1,49 @@
+body {
+  background: #f3f4f6;
+  font-size: 13px;
+}
+
+.page-title {
+  background: #6d747a;
+  border-radius: 0.125rem;
+}
+
+.form-label {
+  margin-bottom: 0.25rem;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.form-control,
+.form-select {
+  height: 32px;
+  font-size: 13px;
+}
+
+textarea.form-control {
+  height: auto;
+}
+
+input[readonly] {
+  background-color: #f8f9fa;
+}
+
+.table thead th {
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.table td {
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.bi-pencil-square:hover {
+  color: #0d6efd;
+  cursor: pointer;
+}
+
+.bi-trash:hover {
+  color: #dc3545;
+  cursor: pointer;
+}

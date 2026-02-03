@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stock Damage</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="stock-damage.css" />
+  </head>
+
+  <body>
+    <div class="container-fluid py-2">
+      <!-- TITLE BAR -->
+      <div
+        class="page-title text-white px-3 py-2 mb-2 d-flex align-items-center justify-content-between"
+      >
+        <strong><i class="bi bi-box-seam me-1"></i> Stock Damage</strong>
+        <button type="button" class="btn btn-sm btn-light" title="Edit">
+          <i class="bi bi-pencil-square"></i>
+        </button>
+      </div>
+
+      <!-- FORM PANEL -->
+      <div class="card mb-2 shadow-sm">
+        <div class="card-body">
+          <form id="stockDamageForm">
+            <div class="row g-3">
+              <!-- LEFT SIDE -->
+              <div class="col-12 col-lg-6">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Date</label>
+                    <input type="date" class="form-control" id="damageDate" />
+                  </div>
+
+                  <div class="col-md-6">
+                    <label class="form-label">Voucher No</label>
+                    <input
+                      class="form-control"
+                      id="voucherNo"
+                      placeholder="Auto generated"
+                      readonly
+                    />
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Warehouse Name</label>
+                    <select class="form-select" id="godownId"></select>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Item Name</label>
+                    <select class="form-select" id="subItemId"></select>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="row g-2">
+                      <div class="col-md-4">
+                        <label class="form-label">Item Code</label>
+                        <input class="form-control" id="itemCode" readonly />
+                      </div>
+                      <div class="col-md-4">
+                        <label class="form-label">Unit</label>
+                        <input class="form-control" id="unit" readonly />
+                      </div>
+                      <div class="col-md-4">
+                        <label class="form-label">Stock</label>
+                        <input class="form-control" id="stockQty" readonly />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Batch No</label>
+                    <select class="form-select" id="batchNo">
+                      <option value="NA">NA</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- RIGHT SIDE -->
+              <div class="col-12 col-lg-6">
+                <div class="row g-3">
+                  <div class="col-12">
+                    <label class="form-label">Currency</label>
+                    <select class="form-select" id="currencyId"></select>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="row g-2">
+                      <div class="col-md-6">
+                        <label class="form-label">Quantity</label>
+                        <input
+                          type="number"
+                          class="form-control"
+                          id="quantity"
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label">Rate</label>
+                        <input type="number" class="form-control" id="rate" />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Amount In</label>
+                    <input class="form-control" id="amountIn" readonly />
+                  </div>
+
+                  <div class="col-12">
+                    <div class="row g-2">
+                      <div class="col-md-6">
+                        <label class="form-label">Exchange Rate (BDT)</label>
+                        <input
+                          class="form-control"
+                          id="exchangeRate"
+                          readonly
+                        />
+                      </div>
+                      <div class="col-md-6">
+                        <label class="form-label">Total Amount</label>
+                        <input class="form-control" id="lineTotal" readonly />
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Dr A/C Head</label>
+                    <input class="form-control" value="Stock Damage" readonly />
+                  </div>
+
+                  <div class="col-12">
+                    <label class=" form-label">Employee Name </label>
+                    <i id = "empBtn" class="bi bi-pencil-square text-primary"
+                    style="cursor:pointer;"></i>
+                    <select class="form-select" id="employeeId"></select>
+                  </div>
+
+                  <div class="col-12">
+                    <label class="form-label">Comments</label>
+                    <textarea
+                      class="form-control"
+                      id="comments"
+                      rows="3"
+                    ></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <!-- ADD BUTTON -->
+              <div class="col-12">
+                <button type="button" class="btn btn-secondary" id="addBtn">
+                  <i class="bi bi-plus-circle me-1"></i> Add
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- GRID -->
+      <div class="card mb-2 shadow-sm">
+        <div class="card-body p-0">
+          <div class="table-responsive">
+            <table class="table table-bordered table-sm mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th>SL#</th>
+                  <th>Warehouse Name</th>
+                  <th>Item Name</th>
+                  <th>Item Code</th>
+                  <th>Batch No</th>
+                  <th>Currency</th>
+                  <th>Quantity</th>
+                  <th>Rate</th>
+                  <th>Amount In</th>
+                  <th>ExchangeRate (in BDT)</th>
+                  <th>Total Amount</th>
+                  <th class="text-center">Edit</th>
+                  <th class="text-center">Delete</th>
+                </tr>
+              </thead>
+              <tbody id="detailsTableBody">
+                <tr>
+                  <td colspan="9" class="text-center text-muted py-3">
+                    No matching records found
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="d-flex justify-content-between align-items-center">
+        <button class="btn btn-success" id="saveBtn">
+          <i class="bi bi-save me-1"></i> Save
+        </button>
+
+        <div class="d-flex align-items-center gap-2">
+          <strong>Total Amount</strong>
+          <input
+            class="form-control text-end"
+            id="grandTotal"
+            readonly
+            style="width: 200px"
+          />
+        </div>
+      </div>
+    </div>
+    <!-- jQuery (REQUIRED) -->
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="stock-damage.js"></script>
+  </body>
+</html>
